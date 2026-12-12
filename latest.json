@@ -1,0 +1,9 @@
+{
+  "version": "4.3.6",
+  "file": "Aurum-4.3.6.exe",
+  "size": 68299264,
+  "sha256": "80821a0cee383b8e3391953018ae08de8ba9f9b3163dbedae0231e6988150e18",
+  "notes": "4.3.6 — New Prime pages and guides\n\n- [Fix] Brand-new items like Kullervo Prime, Rauta Prime and Vitrica Prime now get their pictures right away, show proper part names on the set page, and say \"no trades recorded yet\" instead of a blank price until their first trades come in.\n- [Change] Open worlds and Railjack guides are greyed out while they're being reworked.\n- [New] Arbitrations guide: new Casual tab that explains how Arbitrations work and suggests gear.",
+  "published": "2026-12-12 14:19",
+  "sig": "U6+U4F9qktFXnYdiS5sNDtckPsCDEZYV5gzpeLHmCiAA3x4FyiiLsFbI3srXwVeqmsrIjQNGJMcA3rSMCbq4BQ=="
+}
